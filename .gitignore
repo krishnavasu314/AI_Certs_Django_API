@@ -1,0 +1,9 @@
+envi/
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+moudule_api/db.sqlite3
+.pytest_cache/
+.coverage
+.DS_Store
